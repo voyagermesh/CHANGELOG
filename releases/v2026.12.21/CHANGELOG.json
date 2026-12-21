@@ -1,7 +1,7 @@
 {
   "product_line": "Voyager",
   "release": "v2026.12.21",
-  "release_date": "2026-12-21T15:50:09.327315967Z",
+  "release_date": "2026-12-21T16:33:54.608843193Z",
   "release_project_url": "https://github.com/voyagermesh/CHANGELOG",
   "docs_url": "https://voyagermesh.com/docs/v2026.12.21",
   "kubernetes_version": "1.28+",
@@ -35,6 +35,36 @@
             {
               "SHA": "df0ff187c",
               "Subject": "Configure dependabot refresh schedule (#74)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/voyagermesh/cli",
+      "releases": [
+        {
+          "tag": "v0.2.0",
+          "commits": [
+            {
+              "SHA": "110fef7",
+              "Subject": "Prepare for release v0.2.0 (#40)"
+            },
+            {
+              "SHA": "716b398",
+              "Subject": "Update golang.org/x and go-openapi/swag dependencies (#39)"
+            },
+            {
+              "SHA": "f4d21ba",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#38)"
+            },
+            {
+              "SHA": "fb32917",
+              "Subject": "Harden CI workflows (#36)"
+            },
+            {
+              "SHA": "8f8c672",
+              "Subject": "Configure dependabot refresh schedule (#35)"
             }
           ]
         }

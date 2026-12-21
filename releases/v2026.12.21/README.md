@@ -14,3 +14,15 @@
 
 
 
+## [voyagermesh/cli](https://github.com/voyagermesh/cli)
+
+### [v0.2.0](https://github.com/voyagermesh/cli/releases/tag/v0.2.0)
+
+- [110fef7](https://github.com/voyagermesh/cli/commit/110fef7) Prepare for release v0.2.0 (#40)
+- [716b398](https://github.com/voyagermesh/cli/commit/716b398) Update golang.org/x and go-openapi/swag dependencies (#39)
+- [f4d21ba](https://github.com/voyagermesh/cli/commit/f4d21ba) Use Go 1.27, k8s 1.37 & debian:13 (#38)
+- [fb32917](https://github.com/voyagermesh/cli/commit/fb32917) Harden CI workflows (#36)
+- [8f8c672](https://github.com/voyagermesh/cli/commit/8f8c672) Configure dependabot refresh schedule (#35)
+
+
+
