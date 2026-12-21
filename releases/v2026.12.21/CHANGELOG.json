@@ -1,0 +1,44 @@
+{
+  "product_line": "Voyager",
+  "release": "v2026.12.21",
+  "release_date": "2026-12-21T15:50:09.327315967Z",
+  "release_project_url": "https://github.com/voyagermesh/CHANGELOG",
+  "docs_url": "https://voyagermesh.com/docs/v2026.12.21",
+  "kubernetes_version": "1.28+",
+  "projects": [
+    {
+      "url": "github.com/voyagermesh/apimachinery",
+      "releases": [
+        {
+          "tag": "v0.13.0",
+          "commits": [
+            {
+              "SHA": "ec18d2c62",
+              "Subject": "Update dependencies (#79)"
+            },
+            {
+              "SHA": "a816c6eca",
+              "Subject": "Use Go 1.27, k8s 1.37 & debian:13 (#78)"
+            },
+            {
+              "SHA": "386b843c7",
+              "Subject": "Migrate code generation to kube_codegen.sh (#77)"
+            },
+            {
+              "SHA": "33d53cde7",
+              "Subject": "Harden CI workflows (#76)"
+            },
+            {
+              "SHA": "d6702144c",
+              "Subject": "Configure dependabot refresh schedule (#75)"
+            },
+            {
+              "SHA": "df0ff187c",
+              "Subject": "Configure dependabot refresh schedule (#74)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
