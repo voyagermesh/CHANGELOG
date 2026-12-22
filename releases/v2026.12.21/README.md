@@ -39,3 +39,12 @@
 
 
 
+## [voyagermesh/installer](https://github.com/voyagermesh/installer)
+
+### [v2026.12.21](https://github.com/voyagermesh/installer/releases/tag/v2026.12.21)
+
+- [63e1418f](https://github.com/voyagermesh/installer/commit/63e1418f) Prepare for release v2026.12.21 (#225)
+- [404a0096](https://github.com/voyagermesh/installer/commit/404a0096) Makefile: use update-codegen.sh bundled in the gengo-builder image, bump image to release-1.34 (#218)
+
+
+

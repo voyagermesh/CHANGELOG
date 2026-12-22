@@ -1,7 +1,7 @@
 {
   "product_line": "Voyager",
   "release": "v2026.12.21",
-  "release_date": "2026-12-22T08:19:41.418831068Z",
+  "release_date": "2026-12-22T16:50:49.347110922Z",
   "release_project_url": "https://github.com/voyagermesh/CHANGELOG",
   "docs_url": "https://voyagermesh.com/docs/v2026.12.21",
   "kubernetes_version": "1.28+",
@@ -99,6 +99,24 @@
             {
               "SHA": "5c5ccb1e4",
               "Subject": "Configure dependabot refresh schedule (#124)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "github.com/voyagermesh/installer",
+      "releases": [
+        {
+          "tag": "v2026.12.21",
+          "commits": [
+            {
+              "SHA": "63e1418f",
+              "Subject": "Prepare for release v2026.12.21 (#225)"
+            },
+            {
+              "SHA": "404a0096",
+              "Subject": "Makefile: use update-codegen.sh bundled in the gengo-builder image, bump image to release-1.34 (#218)"
             }
           ]
         }
