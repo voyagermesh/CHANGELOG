@@ -48,3 +48,14 @@
 
 
 
+## [voyagermesh/voyager](https://github.com/voyagermesh/voyager)
+
+### [v2026.12.21](https://github.com/voyagermesh/voyager/releases/tag/v2026.12.21)
+
+- [2c4fa63](https://github.com/voyagermesh/voyager/commit/2c4fa63) Prepare for release v2026.12.21 (#1650)
+- [8c009f4](https://github.com/voyagermesh/voyager/commit/8c009f4) Use Go 1.27, k8s 1.37 & debian:13 (#1648)
+- [f1cc577](https://github.com/voyagermesh/voyager/commit/f1cc577) Harden CI workflows (#1647)
+- [910182f](https://github.com/voyagermesh/voyager/commit/910182f) Configure dependabot refresh schedule (#1645)
+
+
+
