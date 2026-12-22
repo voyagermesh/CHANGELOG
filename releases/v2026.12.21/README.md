@@ -1,4 +1,4 @@
-# Voyager v2026.12.21 (2026-12-21)
+# Voyager v2026.12.21 (2026-12-22)
 
 
 ## [voyagermesh/apimachinery](https://github.com/voyagermesh/apimachinery)
@@ -23,6 +23,19 @@
 - [f4d21ba](https://github.com/voyagermesh/cli/commit/f4d21ba) Use Go 1.27, k8s 1.37 & debian:13 (#38)
 - [fb32917](https://github.com/voyagermesh/cli/commit/fb32917) Harden CI workflows (#36)
 - [8f8c672](https://github.com/voyagermesh/cli/commit/8f8c672) Configure dependabot refresh schedule (#35)
+
+
+
+## [voyagermesh/haproxy-ingress](https://github.com/voyagermesh/haproxy-ingress)
+
+### [v17.6.0](https://github.com/voyagermesh/haproxy-ingress/releases/tag/v17.6.0)
+
+- [2d59c53e](https://github.com/voyagermesh/haproxy-ingress/commit/2d59c53e5) Prepare for release v17.6.0 (#139)
+- [e1454268](https://github.com/voyagermesh/haproxy-ingress/commit/e1454268a) Update HAProxy to 3.5.1 (#138)
+- [0a54edd6](https://github.com/voyagermesh/haproxy-ingress/commit/0a54edd6a) Update dependencies (#137)
+- [1e3ce12b](https://github.com/voyagermesh/haproxy-ingress/commit/1e3ce12b0) Use Go 1.27, k8s 1.37 & debian:13 (#133)
+- [f57e4f03](https://github.com/voyagermesh/haproxy-ingress/commit/f57e4f037) Harden CI workflows (#125)
+- [5c5ccb1e](https://github.com/voyagermesh/haproxy-ingress/commit/5c5ccb1e4) Configure dependabot refresh schedule (#124)
 
 
 
